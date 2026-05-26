@@ -1,6 +1,6 @@
-# Shri Geeta Tours and Travels
+# Shiri Geeta Tours and Travels
 
-Responsive tourism website for Shri Geeta Tours and Travels with a WhatsApp-first enquiry flow.
+Responsive tourism website for Shiri Geeta Tours and Travels with a WhatsApp-first enquiry flow.
 
 ## Local development
 
