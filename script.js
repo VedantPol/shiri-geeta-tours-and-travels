@@ -24,7 +24,7 @@ if (travelForm) {
     event.preventDefault();
     const formData = new FormData(travelForm);
     const message = [
-      "Hi Shiri Geeta Tours and Travels, I want to plan a trip.",
+      "Hi SHRI GEETA TOURS AND TRAVELS, I want to plan a trip.",
       `Name: ${formData.get("name") || ""}`,
       `Phone: ${formData.get("phone") || ""}`,
       `Destination: ${formData.get("destination") || ""}`,
